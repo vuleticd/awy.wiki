@@ -61,3 +61,21 @@ override: { class: [
 description: "Install sequence extension",
 ```
 
+**default_config**
+
+Object, containing module specific parts of global configuration
+```es6
+default_config: {
+            db: {
+                db: 'awy',
+                implicit_migration: true,
+            },
+            'cookie/admin/lifetime': 900,  // Alternative syntax
+            modules: {
+                awy_install: {
+                    theme: 'awy_admin_defaultTheme',
+                    default_locale: 'en_US',
+                },
+            },
+}
+```
