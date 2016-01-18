@@ -23,3 +23,15 @@ let c =  {
 export default c;
 ```
 
+### modules.js
+
+```js
+let modulesEnabled = {
+        ...
+	namespace_module: {
+		enabled: true,
+	}
+}
+
+export default modulesEnabled;
+```
