@@ -1,1 +1,41 @@
-sdsd
+Layout files are ".js" files with single exported layout object containing layout directives.
+
+## Reusable layout blocks vs. route layouts
+
+There are 2 main types of layout directives:
+
+* route layout typically named with leading "/" . These layouts correspond to controller actions.
+
+```javascript
+let layout =  {
+	.....
+	"/login": [
+		{ include: 'base' },
+		{ root: 'baseroot' },
+		{ hook: 'main', views: 'login' }
+	],
+	......
+}
+export default layout;
+```
+
+* reusable blocks, without leading "/". These are used by route layouts via include directive.
+
+```javascript
+let layout =  {
+	.....
+	base: [
+		{ root: 'root' },
+		{ hook: 'header', views: 'admin/header' },
+		{ view: 'head', do: [
+			[ 'css' , 'css/normalize.css@awy_core', 'css/skeleton.css@awy_core'],
+			[ 'css' , 'css/admin.css@awy_admin'],
+		] }
+
+	],
+	......
+}
+export default layout;
+```
+
+ 
