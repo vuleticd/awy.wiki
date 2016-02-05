@@ -1,9 +1,7 @@
 
 ```bash
 # Assumes TRACEUR_DIR and AWY_DIR are sibling folders
-
-
-# PRODUCTION WITH BUNDLE
+### PRODUCTION WITH BUNDLE ###
 
 cd TRACEUR_DIR
 # COMPILES EVERY FILE from ES6 to ES5 System.register format, with module names 
@@ -16,7 +14,7 @@ php -f bundle.php
 
 
 
-# PRODUCTION WITHOUT BUNDLE
+### PRODUCTION WITHOUT BUNDLE  ###
 
 # cd TRACEUR_DIR
 # COMPILES EVERY FILE from ES6 to ES5 System.register format, anonymous for  
@@ -24,8 +22,8 @@ php -f bundle.php
 # COPY EVERYTHING TO AWY
 # cp -r out/app/ ../AWY_DIR/es5/
 # cd AWY_DIR
-// minimize app/ files
-// php -f compile.php
+# minimize app/ files
+# php -f compile.php
 
 ```
 
